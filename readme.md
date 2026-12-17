@@ -24,7 +24,7 @@ A sleek, dark-mode Rock Paper Scissors game built with vanilla HTML, CSS, and Ja
 
 2\. Open `index.html` in any web browser.
 
-
+[click to view](https://minshida-latheef.github.io/rock-paper-scissors-js/)
 
 \## Tech Stack
 
