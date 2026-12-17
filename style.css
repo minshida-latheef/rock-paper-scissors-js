@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #090d16;
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.card {
+  background-color: #111827;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.5);
+  border: 1px solid #1f2937;
+}
+
+h1 {
+  font-size: 1.6rem;
+  color: #38bdf8;
+  margin-bottom: 1.25rem;
+}
+
+.scoreboard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.score-box {
+  background-color: #1e293b;
+  padding: 0.75rem;
+  border-radius: 12px;
+}
+
+.score-box span {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #94a3b8;
+  margin-bottom: 0.2rem;
+}
+
+.score-box strong {
+  font-size: 1.6rem;
+  color: #f8fafc;
+}
+
+.arena {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #020617;
+  padding: 1.25rem;
+  border-radius: 14px;
+  margin-bottom: 1.25rem;
+  border: 1px solid #1e293b;
+}
+
+.fighter span {
+  display: block;
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 0.4rem;
+}
+
+.pick {
+  font-size: 2.75rem;
+  line-height: 1;
+}
+
+.vs {
+  font-weight: 800;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+.result {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  min-height: 1.5rem;
+  color: #cbd5e1;
+}
+
+.result.win {
+  color: #4ade80;
+}
+
+.result.lose {
+  color: #f87171;
+}
+
+.result.draw {
+  color: #facc15;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.choice-btn {
+  background-color: #1e293b;
+  border: 2px solid #334155;
+  border-radius: 14px;
+  font-size: 2.25rem;
+  padding: 0.85rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.choice-btn:hover {
+  transform: translateY(-3px);
+  border-color: #38bdf8;
+  background-color: #26354d;
+}
+
+.choice-btn:active {
+  transform: scale(0.95);
+}
+
+.reset-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: transparent;
+  color: #94a3b8;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reset-btn:hover {
+  background-color: #1e293b;
+  color: #f8fafc;
+}

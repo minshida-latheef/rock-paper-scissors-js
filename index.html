@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClashRPS | Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>ClashRPS</h1>
+
+    <div class="scoreboard">
+      <div class="score-box">
+        <span>You</span>
+        <strong id="player-score">0</strong>
+      </div>
+      <div class="score-box">
+        <span>CPU</span>
+        <strong id="cpu-score">0</strong>
+      </div>
+    </div>
+
+    <div class="arena">
+      <div class="fighter">
+        <div id="player-pick" class="pick">❔</div>
+        <span>Your Move</span>
+      </div>
+      <div class="vs">VS</div>
+      <div class="fighter">
+        <div id="cpu-pick" class="pick">❔</div>
+        <span>CPU Move</span>
+      </div>
+    </div>
+
+    <p id="result" class="result">Choose your weapon!</p>
+
+    <div class="choices">
+      <button class="choice-btn" data-choice="rock" title="Rock">🪨</button>
+      <button class="choice-btn" data-choice="paper" title="Paper">📄</button>
+      <button class="choice-btn" data-choice="scissors" title="Scissors">✂️</button>
+    </div>
+
+    <button id="reset-btn" class="reset-btn">Reset Score</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
